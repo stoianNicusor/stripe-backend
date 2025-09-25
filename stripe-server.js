@@ -18,8 +18,8 @@ app.post('/create-checkout-session', async (req, res) => {
         mode: 'subscription',
         payment_method_types: ['card'],
         line_items: [{ price: priceId, quantity: 1 }],
-        success_url: 'http://localhost:5173/success',
-        cancel_url: 'http://localhost:5173/cancel',
+        success_url: 'https://cryptoprojectredux.netlify.app/success',
+        cancel_url: 'https://cryptoprojectredux.netlify.app/cancel',
         });
         res.json({ id: session.id }); // Send to front the id of the session
 });
